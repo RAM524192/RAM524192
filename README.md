@@ -5,8 +5,8 @@
 
 <p align="center">
   <img
-    alt="Typing animation: Full-Stack Developer · Data Science · Lifelong Learner · Turning Ideas Into Code"
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=38BDF8&center=true&width=700&lines=Full-Stack+Developer+%F0%9F%92%BB;Data+Science+Enthusiast+%F0%9F%93%8A;Lifelong+Learner+%F0%9F%8C%80;Turning+Ideas+Into+Code+%E2%9C%A8"
+    alt="Typing animation: Full-Stack Developer · Data Science · Dedicated Autodidact · Turning Ideas Into Code"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=4000&pause=1000&color=38BDF8&center=true&width=700&lines=Full-Stack+Developer+%F0%9F%92%BB;Data+Science+%F0%9F%93%8A;Dedicated+Autodidact+%F0%9F%8C%80;Turning+Ideas+Into+Code+%E2%9C%A8"
   />
 </p>
 
